@@ -1,0 +1,6 @@
+fastapi>=0.116.0
+uvicorn[standard]>=0.35.0
+python-dotenv>=1.1.0
+influxdb3-python>=0.15.0
+pyarrow>=21.0.0
+pandas>=2.3.0

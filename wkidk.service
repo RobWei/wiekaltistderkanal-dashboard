@@ -1,0 +1,23 @@
+[Unit]
+Description=Wie kalt ist der Kanal Dashboard
+After=network.target
+
+[Service]
+Type=simple
+
+User=root
+Group=root
+
+WorkingDirectory=/opt/wkidk-python3
+
+Environment="PATH=/opt/wkidk-python3/.venv/bin"
+
+ExecStart=/opt/wkidk-python3/.venv/bin/python3 -m uvicorn app:app \
+    --host 127.0.0.1 \
+    --port 8080
+
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
